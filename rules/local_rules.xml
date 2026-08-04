@@ -1,0 +1,10 @@
+<group name="local,syslog,sshd,">
+  <rule id="100001" level="10">
+    <if_sid>5715</if_sid>
+    <user>ubuntu-target</user>
+    <description>CUSTOM RULE: Critical user 'ubuntu-target' logged in via SSH!</description>
+    <mitre>
+      <id>T1078</id>
+    </mitre>
+  </rule>
+</group>
